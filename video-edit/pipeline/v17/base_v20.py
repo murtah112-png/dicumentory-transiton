@@ -1,0 +1,23 @@
+from plan import *
+SH="unsharp=5:5:0.35"
+lst=[]
+# intro: jacket 3.2-6.2 of e6c1 at 2x, floor cropped + accelerating push-in
+zA=f"1.25*(1+0.12*(on/{NI})+0.30*pow(on/{NI},4))"
+run(['ffmpeg','-y','-v','error','-ss','3.2','-t','3.1','-i',src('e6c11e34'),'-an','-vf',
+ f"setpts=(PTS-STARTPTS)/2,fps={FPS},scale=1536:1920:flags=lanczos,crop=1080:1920,scale=2160:3840:flags=lanczos,"
+ f"zoompan=z='{zA}':d=1:x='iw/2-(iw/zoom/2)':y='max(0,min(ih-ih/zoom,0.36*ih-ih/zoom/2))':s=1080x1920:fps={FPS},{GRADE},{SH},setsar=1,format=yuv420p",
+ '-frames:v',str(NI),'-c:v','libx264','-crf','15','-preset','fast','seg/i0.mp4']); lst.append('i0.mp4')
+for k,p in enumerate(L):
+    if p['clip']=='HOLD': continue
+    n=p['n']+(9 if p['clip']=='e6c11e34' else 0)
+    if p['clip']=='e6c11e34':
+        geo="scale=1536:1920:flags=lanczos,crop=1080:1920,eq=gamma=1.45:saturation=0.97"   # 720x900 -> cover 9:16, matched to IMG_2955 brightness
+        extra=f",{SH},tpad=stop_mode=clone:stop_duration=1"
+    else:
+        z=p['z']; W=int(round(1080*z/2))*2; H=int(round(1920*z/2))*2
+        geo=f"scale={W}:{H}:flags=lanczos,crop=1080:1920:(iw-1080)/2:(ih-1920)*0.25"; extra=",unsharp=5:5:0.2"
+    run(['ffmpeg','-y','-v','error','-ss',f"{p['a']:.4f}",'-i',src(p['clip']),'-an','-vf',
+         f"fps={FPS},{geo},{GRADE}{extra},setsar=1,format=yuv420p",'-frames:v',str(n),'-c:v','libx264','-crf','15','-preset','fast',f'seg/{k}.mp4'])
+    lst.append(f'{k}.mp4'); print(k,flush=True)
+open('seg/list.txt','w').write(''.join(f"file '{x}'\n" for x in lst))
+run(['ffmpeg','-y','-v','error','-f','concat','-safe','0','-i','seg/list.txt','-c','copy','base.mp4'])

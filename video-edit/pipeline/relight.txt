@@ -1,0 +1,7 @@
+[0:v]split[o][p];
+[p]curves=master='0/0 0.25/0.29 0.5/0.55 0.8/0.83 1/1',eq=saturation=1.05,split[g][g2];
+[g2]eq=brightness=0.03:gamma=1.18,colorbalance=rm=0.05:gm=0.01:bm=-0.04:rh=0.02:bh=-0.02,format=yuv420p[b];
+[1:v]format=gray,scale=1080:1920[mk];
+[g]format=yuv420p[gy];
+[gy][b][mk]maskedmerge[r];
+[o][r]overlay=enable='gte(t,3.766)':format=auto[v]

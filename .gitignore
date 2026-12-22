@@ -1,0 +1,13 @@
+# media and render output (kept out of git)
+*.mp4
+*.mov
+*.m4a
+*.wav
+*.mp3
+*.npy
+*.jpg
+*.png
+!cutroom-offline/icons/*.png
+__pycache__/
+.env*
+node_modules/

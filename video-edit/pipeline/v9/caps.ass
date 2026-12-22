@@ -1,0 +1,153 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter Black,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,7,3,2,60,60,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.41,0:00:02.29,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}HEY{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.29,0:00:02.43,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}MY{\c&HFFFFFF&} NAME IS
+Dialogue: 0,0:00:02.43,0:00:02.55,Cap,,0,0,0,,MY {\c&HE6CD2D&}NAME{\c&HFFFFFF&} IS
+Dialogue: 0,0:00:02.55,0:00:02.63,Cap,,0,0,0,,MY NAME {\c&HE6CD2D&}IS{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.63,0:00:02.97,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}MURTAZA{\c&HFFFFFF&} AND
+Dialogue: 0,0:00:02.97,0:00:03.21,Cap,,0,0,0,,MURTAZA {\c&HE6CD2D&}AND{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.21,0:00:03.51,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}VOLUNTEERING{\c&HFFFFFF&} FOR
+Dialogue: 0,0:00:03.51,0:00:03.85,Cap,,0,0,0,,VOLUNTEERING {\c&HE6CD2D&}FOR{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.85,0:00:04.13,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}THE{\c&HFFFFFF&} IAC 2026 WAS
+Dialogue: 0,0:00:04.13,0:00:05.45,Cap,,0,0,0,,THE {\c&HE6CD2D&}IAC 2026{\c&HFFFFFF&} WAS
+Dialogue: 0,0:00:05.45,0:00:05.95,Cap,,0,0,0,,THE IAC 2026 {\c&HE6CD2D&}WAS{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.95,0:00:06.29,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}A{\c&HFFFFFF&} BIG MILESTONE
+Dialogue: 0,0:00:06.29,0:00:06.57,Cap,,0,0,0,,A {\c&HE6CD2D&}BIG{\c&HFFFFFF&} MILESTONE
+Dialogue: 0,0:00:06.57,0:00:06.95,Cap,,0,0,0,,A BIG {\c&HE6CD2D&}MILESTONE{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.95,0:00:07.21,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}FOR{\c&HFFFFFF&} MY AEROSPACE
+Dialogue: 0,0:00:07.21,0:00:07.35,Cap,,0,0,0,,FOR {\c&HE6CD2D&}MY{\c&HFFFFFF&} AEROSPACE
+Dialogue: 0,0:00:07.35,0:00:07.61,Cap,,0,0,0,,FOR MY {\c&HE6CD2D&}AEROSPACE{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.61,0:00:08.29,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}JOURNEY{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.60,0:00:09.20,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}SEEING{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.20,0:00:09.62,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}GROUNDBREAKING{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.62,0:00:10.24,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}PROJECTS{\c&HFFFFFF&} AND
+Dialogue: 0,0:00:10.24,0:00:10.58,Cap,,0,0,0,,PROJECTS {\c&HE6CD2D&}AND{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.58,0:00:11.22,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}ABSTRACTS{\c&HFFFFFF&} DONE
+Dialogue: 0,0:00:11.22,0:00:11.32,Cap,,0,0,0,,ABSTRACTS {\c&HE6CD2D&}DONE{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.32,0:00:11.52,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}BY{\c&HFFFFFF&} BRILLIANT
+Dialogue: 0,0:00:11.52,0:00:11.80,Cap,,0,0,0,,BY {\c&HE6CD2D&}BRILLIANT{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.80,0:00:12.31,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}STUDENTS{\c&HFFFFFF&} AND BY
+Dialogue: 0,0:00:12.31,0:00:12.93,Cap,,0,0,0,,STUDENTS {\c&HE6CD2D&}AND{\c&HFFFFFF&} BY
+Dialogue: 0,0:00:12.93,0:00:13.27,Cap,,0,0,0,,STUDENTS AND {\c&HE6CD2D&}BY{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.27,0:00:13.57,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}SENIOR{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.57,0:00:14.29,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}PROFESSIONALS{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.29,0:00:14.75,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}FUELED{\c&HFFFFFF&} MY
+Dialogue: 0,0:00:14.75,0:00:15.07,Cap,,0,0,0,,FUELED {\c&HE6CD2D&}MY{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.07,0:00:15.51,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}PASSION{\c&HFFFFFF&} FOR BOTH
+Dialogue: 0,0:00:15.51,0:00:15.83,Cap,,0,0,0,,PASSION {\c&HE6CD2D&}FOR{\c&HFFFFFF&} BOTH
+Dialogue: 0,0:00:15.83,0:00:16.07,Cap,,0,0,0,,PASSION FOR {\c&HE6CD2D&}BOTH{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.07,0:00:16.67,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}AERONAUTICAL{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.67,0:00:17.05,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}ENGINEERING{\c&HFFFFFF&} AND
+Dialogue: 0,0:00:17.05,0:00:17.79,Cap,,0,0,0,,ENGINEERING {\c&HE6CD2D&}AND{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.79,0:00:18.43,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}ASTRONAUTICAL{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.43,0:00:19.11,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}ENGINEERING{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.40,0:00:20.04,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}FOR{\c&HFFFFFF&} ME
+Dialogue: 0,0:00:20.04,0:00:20.44,Cap,,0,0,0,,FOR {\c&HE6CD2D&}ME{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.44,0:00:20.54,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}THE{\c&HFFFFFF&} HIGHLIGHT OF
+Dialogue: 0,0:00:20.54,0:00:20.76,Cap,,0,0,0,,THE {\c&HE6CD2D&}HIGHLIGHT{\c&HFFFFFF&} OF
+Dialogue: 0,0:00:20.76,0:00:20.96,Cap,,0,0,0,,THE HIGHLIGHT {\c&HE6CD2D&}OF{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.96,0:00:21.12,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}THE{\c&HFFFFFF&} EVENT WAS
+Dialogue: 0,0:00:21.12,0:00:21.42,Cap,,0,0,0,,THE {\c&HE6CD2D&}EVENT{\c&HFFFFFF&} WAS
+Dialogue: 0,0:00:21.42,0:00:21.78,Cap,,0,0,0,,THE EVENT {\c&HE6CD2D&}WAS{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.78,0:00:22.02,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}THE{\c&HFFFFFF&} NETWORKING
+Dialogue: 0,0:00:22.02,0:00:22.48,Cap,,0,0,0,,THE {\c&HE6CD2D&}NETWORKING{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.48,0:00:23.02,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}OPPORTUNITIES{\c&HFFFFFF&} I
+Dialogue: 0,0:00:23.02,0:00:23.40,Cap,,0,0,0,,OPPORTUNITIES {\c&HE6CD2D&}I{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.40,0:00:23.52,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}GOT{\c&HFFFFFF&} TO HAVE
+Dialogue: 0,0:00:23.52,0:00:23.74,Cap,,0,0,0,,GOT {\c&HE6CD2D&}TO{\c&HFFFFFF&} HAVE
+Dialogue: 0,0:00:23.74,0:00:24.08,Cap,,0,0,0,,GOT TO {\c&HE6CD2D&}HAVE{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.08,0:00:24.42,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}AND{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:24.42,0:00:24.70,Cap,,0,0,0,,AND {\c&HE6CD2D&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.70,0:00:25.27,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}FACE-TO-FACE{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.27,0:00:25.83,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}INTERACTIONS{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.83,0:00:26.41,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}WITH{\c&HFFFFFF&} EXPERTS
+Dialogue: 0,0:00:26.41,0:00:27.27,Cap,,0,0,0,,WITH {\c&HE6CD2D&}EXPERTS{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.27,0:00:27.49,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}ENGINEERS{\c&HFFFFFF&} AND
+Dialogue: 0,0:00:27.49,0:00:28.01,Cap,,0,0,0,,ENGINEERS {\c&HE6CD2D&}AND{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.01,0:00:28.53,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}ASTRONAUTS{\c&HFFFFFF&} AND
+Dialogue: 0,0:00:28.53,0:00:29.19,Cap,,0,0,0,,ASTRONAUTS {\c&HE6CD2D&}AND{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.19,0:00:29.51,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}THEM{\c&HFFFFFF&} SHARING
+Dialogue: 0,0:00:29.51,0:00:30.07,Cap,,0,0,0,,THEM {\c&HE6CD2D&}SHARING{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.07,0:00:30.33,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}THEIR{\c&HFFFFFF&} WEALTH OF
+Dialogue: 0,0:00:30.33,0:00:30.71,Cap,,0,0,0,,THEIR {\c&HE6CD2D&}WEALTH{\c&HFFFFFF&} OF
+Dialogue: 0,0:00:30.71,0:00:30.95,Cap,,0,0,0,,THEIR WEALTH {\c&HE6CD2D&}OF{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.95,0:00:31.57,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}KNOWLEDGE{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.87,0:00:32.37,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}I{\c&HFFFFFF&} WOULD LIKE
+Dialogue: 0,0:00:32.37,0:00:32.51,Cap,,0,0,0,,I {\c&HE6CD2D&}WOULD{\c&HFFFFFF&} LIKE
+Dialogue: 0,0:00:32.51,0:00:32.71,Cap,,0,0,0,,I WOULD {\c&HE6CD2D&}LIKE{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.71,0:00:32.87,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}TO{\c&HFFFFFF&} GIVE A
+Dialogue: 0,0:00:32.87,0:00:33.01,Cap,,0,0,0,,TO {\c&HE6CD2D&}GIVE{\c&HFFFFFF&} A
+Dialogue: 0,0:00:33.01,0:00:33.15,Cap,,0,0,0,,TO GIVE {\c&HE6CD2D&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.15,0:00:33.51,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}MASSIVE{\c&HFFFFFF&} THANK
+Dialogue: 0,0:00:33.51,0:00:33.81,Cap,,0,0,0,,MASSIVE {\c&HE6CD2D&}THANK{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.81,0:00:34.11,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}YOU{\c&HFFFFFF&} TO TÜBİTAK
+Dialogue: 0,0:00:34.11,0:00:34.47,Cap,,0,0,0,,YOU {\c&HE6CD2D&}TO{\c&HFFFFFF&} TÜBİTAK
+Dialogue: 0,0:00:34.47,0:00:35.43,Cap,,0,0,0,,YOU TO {\c&HE6CD2D&}TÜBİTAK{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.43,0:00:35.83,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}T3{\c&HFFFFFF&} AND THE
+Dialogue: 0,0:00:35.83,0:00:36.33,Cap,,0,0,0,,T3 {\c&HE6CD2D&}AND{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:36.33,0:00:36.57,Cap,,0,0,0,,T3 AND {\c&HE6CD2D&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.57,0:00:37.13,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}IAF{\c&HFFFFFF&} FOR THEIR
+Dialogue: 0,0:00:37.13,0:00:37.55,Cap,,0,0,0,,IAF {\c&HE6CD2D&}FOR{\c&HFFFFFF&} THEIR
+Dialogue: 0,0:00:37.55,0:00:37.79,Cap,,0,0,0,,IAF FOR {\c&HE6CD2D&}THEIR{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.79,0:00:38.47,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}EFFORT{\c&HFFFFFF&} AND
+Dialogue: 0,0:00:38.47,0:00:39.33,Cap,,0,0,0,,EFFORT {\c&HE6CD2D&}AND{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.33,0:00:40.01,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}SUPPORT{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.22,0:00:40.58,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}ALSO{\c&HFFFFFF&} A BIG
+Dialogue: 0,0:00:40.58,0:00:40.90,Cap,,0,0,0,,ALSO {\c&HE6CD2D&}A{\c&HFFFFFF&} BIG
+Dialogue: 0,0:00:40.90,0:00:41.06,Cap,,0,0,0,,ALSO A {\c&HE6CD2D&}BIG{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.06,0:00:41.30,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}THANK{\c&HFFFFFF&} YOU TO
+Dialogue: 0,0:00:41.30,0:00:41.60,Cap,,0,0,0,,THANK {\c&HE6CD2D&}YOU{\c&HFFFFFF&} TO
+Dialogue: 0,0:00:41.60,0:00:41.80,Cap,,0,0,0,,THANK YOU {\c&HE6CD2D&}TO{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.80,0:00:41.96,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}ALL{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:41.96,0:00:42.06,Cap,,0,0,0,,ALL {\c&HE6CD2D&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.06,0:00:42.82,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}PROFESSORS{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.92,0:00:43.34,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}MENTORS{\c&HFFFFFF&} AND
+Dialogue: 0,0:00:43.34,0:00:43.80,Cap,,0,0,0,,MENTORS {\c&HE6CD2D&}AND{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.80,0:00:44.24,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}STUDENTS{\c&HFFFFFF&} THAT
+Dialogue: 0,0:00:44.24,0:00:44.86,Cap,,0,0,0,,STUDENTS {\c&HE6CD2D&}THAT{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.86,0:00:45.12,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}HELPED{\c&HFFFFFF&} ME ALONG
+Dialogue: 0,0:00:45.12,0:00:45.38,Cap,,0,0,0,,HELPED {\c&HE6CD2D&}ME{\c&HFFFFFF&} ALONG
+Dialogue: 0,0:00:45.38,0:00:45.60,Cap,,0,0,0,,HELPED ME {\c&HE6CD2D&}ALONG{\c&HFFFFFF&}
+Dialogue: 0,0:00:45.60,0:00:45.82,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}THE{\c&HFFFFFF&} WAY
+Dialogue: 0,0:00:45.82,0:00:46.30,Cap,,0,0,0,,THE {\c&HE6CD2D&}WAY{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.60,0:00:47.16,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}LEAVING{\c&HFFFFFF&} IAC 2026
+Dialogue: 0,0:00:47.16,0:00:48.52,Cap,,0,0,0,,LEAVING {\c&HE6CD2D&}IAC 2026{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.52,0:00:48.84,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}I{\c&HFFFFFF&} MADE A
+Dialogue: 0,0:00:48.84,0:00:48.96,Cap,,0,0,0,,I {\c&HE6CD2D&}MADE{\c&HFFFFFF&} A
+Dialogue: 0,0:00:48.96,0:00:49.06,Cap,,0,0,0,,I MADE {\c&HE6CD2D&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.06,0:00:49.38,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}PROMISE{\c&HFFFFFF&} TO
+Dialogue: 0,0:00:49.38,0:00:49.64,Cap,,0,0,0,,PROMISE {\c&HE6CD2D&}TO{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.64,0:00:49.98,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}MYSELF{\c&HFFFFFF&} TO COME
+Dialogue: 0,0:00:49.98,0:00:50.20,Cap,,0,0,0,,MYSELF {\c&HE6CD2D&}TO{\c&HFFFFFF&} COME
+Dialogue: 0,0:00:50.20,0:00:50.38,Cap,,0,0,0,,MYSELF TO {\c&HE6CD2D&}COME{\c&HFFFFFF&}
+Dialogue: 0,0:00:50.38,0:00:50.52,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}BACK{\c&HFFFFFF&} NEXT YEAR
+Dialogue: 0,0:00:50.52,0:00:50.76,Cap,,0,0,0,,BACK {\c&HE6CD2D&}NEXT{\c&HFFFFFF&} YEAR
+Dialogue: 0,0:00:50.76,0:00:51.34,Cap,,0,0,0,,BACK NEXT {\c&HE6CD2D&}YEAR{\c&HFFFFFF&}
+Dialogue: 0,0:00:51.59,0:00:51.79,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}IF{\c&HFFFFFF&} YOU'RE
+Dialogue: 0,0:00:51.79,0:00:51.93,Cap,,0,0,0,,IF {\c&HE6CD2D&}YOU'RE{\c&HFFFFFF&}
+Dialogue: 0,0:00:51.93,0:00:52.19,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}PASSIONATE{\c&HFFFFFF&} ABOUT
+Dialogue: 0,0:00:52.19,0:00:52.47,Cap,,0,0,0,,PASSIONATE {\c&HE6CD2D&}ABOUT{\c&HFFFFFF&}
+Dialogue: 0,0:00:52.47,0:00:52.87,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}AEROSPACE{\c&HFFFFFF&} I HOPE
+Dialogue: 0,0:00:52.87,0:00:53.77,Cap,,0,0,0,,AEROSPACE {\c&HE6CD2D&}I{\c&HFFFFFF&} HOPE
+Dialogue: 0,0:00:53.77,0:00:53.99,Cap,,0,0,0,,AEROSPACE I {\c&HE6CD2D&}HOPE{\c&HFFFFFF&}
+Dialogue: 0,0:00:53.99,0:00:54.15,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}TO{\c&HFFFFFF&} SEE YOU
+Dialogue: 0,0:00:54.15,0:00:54.37,Cap,,0,0,0,,TO {\c&HE6CD2D&}SEE{\c&HFFFFFF&} YOU
+Dialogue: 0,0:00:54.37,0:00:54.67,Cap,,0,0,0,,TO SEE {\c&HE6CD2D&}YOU{\c&HFFFFFF&}
+Dialogue: 0,0:00:54.67,0:00:55.07,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}AND{\c&HFFFFFF&} ALL MY
+Dialogue: 0,0:00:55.07,0:00:55.27,Cap,,0,0,0,,AND {\c&HE6CD2D&}ALL{\c&HFFFFFF&} MY
+Dialogue: 0,0:00:55.27,0:00:55.43,Cap,,0,0,0,,AND ALL {\c&HE6CD2D&}MY{\c&HFFFFFF&}
+Dialogue: 0,0:00:55.43,0:00:55.81,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}FRIENDS{\c&HFFFFFF&} IN
+Dialogue: 0,0:00:55.81,0:00:56.31,Cap,,0,0,0,,FRIENDS {\c&HE6CD2D&}IN{\c&HFFFFFF&}
+Dialogue: 0,0:00:56.31,0:00:57.39,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}POZNAŃ{\c&HFFFFFF&} POLAND
+Dialogue: 0,0:00:57.39,0:00:57.71,Cap,,0,0,0,,POZNAŃ {\c&HE6CD2D&}POLAND{\c&HFFFFFF&}
+Dialogue: 0,0:00:57.71,0:00:59.43,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&HE6CD2D&}IAC 2027{\c&HFFFFFF&}
